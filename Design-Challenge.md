@@ -32,8 +32,8 @@ _Hoe kunnen we de eindproducten van het Civic Social Media project interactief e
 • Docenten - HBO/WO docenten CMD, communicatie, design, bestuurskunde
 
 ## Resources
-[Design](...)  
-[Content](...)
+[Design](...) - work in progress  
+[Content](...) - work in progress
 
 ## Studentenwerk
 
