@@ -1,4 +1,4 @@
-# Charging the Commons
+# Civic Social Media Toolbox
 ...
 
 ## Resources
