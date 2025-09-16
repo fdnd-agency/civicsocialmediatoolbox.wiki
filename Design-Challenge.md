@@ -13,9 +13,9 @@ Bij dit project hebben we verschillende producten ontwikkeld die ontwerpers en b
 Civic Social Media te ontwikkelen en ontwerpen. Deze zijn uitgewerkt in PDF's en te downloaden op onze
 website.
 
-1. Roadmap Civic Social Media
-2. Ontwerpen voor Civic Social Media
-3. Civic Social Media Toolkit Cards
+1. [Roadmap Civic Social Media](https://civicixdproject.com/civicsocialmedia/projects/civic-social-media-roadmap/)
+2. [Ontwerpen voor Civic Social Media](https://civicixdproject.com/civicsocialmedia/projects/designing-for-civic-social-media/)
+3. [Civic Social Media Toolkit Cards](https://civicixdproject.com/civicsocialmedia/projects/get-your-hands-dirty/)
 
 Het doel van dit project het transformeren van deze statische PDF-documenten naar een interactieve,
 toegankelijke online-ervaring die gebruikers inspireert en in staat stelt om Civic Social Mediaconcepten toe te
