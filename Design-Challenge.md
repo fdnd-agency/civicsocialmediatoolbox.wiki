@@ -24,13 +24,6 @@ passen in hun eigen context.
 ### Design Challenge:
 _Hoe kunnen we de eindproducten van het Civic Social Media project interactief en laagdrempelig online beschikbaar stellen als inspiratie voor ontwerpers, publieke organisaties, burgergroepen, beleidsmakers en docenten, zodat ze overtuigd raken om hiermee aan de slag te gaan en het makkelijk kunnen gebruiken in hun eigen praktijk?_
 
-### Primaire doelgroepen
-• Ontwerpers - UX/UI designers, service designers, digitale ontwerpers
-• Publieke organisaties - Gemeenten, provincies, overheidsinstanties
-• Burgergroepen - Lokale initiatieven, verenigingen, belangengroepen
-• Beleidsmakers - Ambtenaren, bestuurders, strategisch adviseurs
-• Docenten - HBO/WO docenten CMD, communicatie, design, bestuurskunde
-
 ## Resources
 [Design](...) - work in progress  
 [Content](...) - work in progress
