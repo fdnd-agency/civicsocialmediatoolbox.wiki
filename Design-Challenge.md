@@ -32,11 +32,12 @@ _Hoe kunnen we de eindproducten van het Civic Social Media project interactief e
 
 **Sprint 14: Lose Your Head**  
 
-|  |  |  | 
-| :--------------- | :--------------- | :--------------- |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
+* Abeer
+* Yamen
+* Karima
+
+[repository](https://github.com/fdnd-agency/civicsocialmediatoolbox)  
+[live site](...)
 
  
 
