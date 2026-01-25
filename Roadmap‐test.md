@@ -54,7 +54,7 @@ I tested the roadmap on different screen sizes to see how it behaves on mobile, 
 
 From all the tests I did, the roadmap feature works well overall, but there are a few things I still need to change or improve:
 
-- **Screen reader test**: I fixed the main accessibility issue by adding sr-only spans with descriptive labels, but I should also verify the heading hierarchy is logical for screen reader users.
+- **Screen reader test**: I fixed the main accessibility issue by adding sr-only spans.
 - **Contrast test**: Some pyramid layer colors (especially the top ones with lighter colors) do not have enough contrast with the text. I need to discuss this with the client and adjust the colors so they meet WCAG AA standards while keeping the design consistent.
 - **Responsive design**: I improved the mobile layout by making the buttons bigger, but I should continue testing on different devices like tablet to make sure everything is comfortable to use.
 
